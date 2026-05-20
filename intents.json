@@ -1,0 +1,57 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning"],
+      "responses": [
+        "Hello! Welcome to our Bus Service.",
+        "Hi there! How can I help you?"
+      ]
+    },
+    {
+      "tag": "booking",
+      "patterns": [
+        "book ticket",
+        "bus booking",
+        "reserve seat"
+      ],
+      "responses": [
+        "You can book tickets from our website booking page."
+      ]
+    },
+    {
+      "tag": "price",
+      "patterns": [
+        "ticket price",
+        "fare",
+        "cost"
+      ],
+      "responses": [
+        "Ticket prices depend on distance and seat type."
+      ]
+    },
+    {
+      "tag": "timing",
+      "patterns": [
+        "bus timing",
+        "departure",
+        "arrival"
+      ],
+      "responses": [
+        "Buses are available 24x7."
+      ]
+    },
+    {
+      "tag": "bye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you"
+      ],
+      "responses": [
+        "Thank you for visiting!",
+        "Have a nice day!"
+      ]
+    }
+  ]
+}
